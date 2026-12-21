@@ -7,6 +7,22 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/v3_cover_hanbok.jpg</image:loc>
+      <image:title>ASTRA Vol.03 커버 — 바느질의 선, 그리고 무너지지 않은 산성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/v3_chimseon_hands.jpg</image:loc>
+      <image:title>ASTRA Vol.03 표지 기사 — 침선장 구혜자의 손바느질 (AI 생성 에디토리얼 이미지)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/v3_hanbok_portrait.jpg</image:loc>
+      <image:title>ASTRA Vol.03 화보 — 흰 저고리와 연분홍 주름치마 (AI 생성 에디토리얼 이미지)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/v3_ansi_fortress.jpg</image:loc>
+      <image:title>ASTRA Vol.03 화보 — 안개 낀 새벽의 고구려 토축 산성 (AI 생성 에디토리얼 이미지)</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://astrakoreamagazine.github.io/og_image.jpg</image:loc>
       <image:title>ASTRA Vol.01 커버 — 여백의 옷, 한복</image:title>
     </image:image>
