@@ -760,7 +760,7 @@ table.cmp td.c-hanbok{background:rgba(143,47,34,.045)}
 <!-- ================= HOME · VOL.03 (기본 진입 = 최신 호) ================= -->
 <main id="home-v3" class="view on">
   <section class="hero" aria-label="커버 스토리">
-    <img class="hero-img" src="images/v3_cover_hanbok.jpg" alt="한옥 마루 위, 햇빛 드는 창가에 정갈하게 놓인 흰 저고리와 쪽빛 고름, 실패와 가위, 바늘" fetchpriority="high">
+    <img class="hero-img" src="images/v3_cover_hanbok.jpg" alt="한옥 마루 위, 햇빛 드는 창가에 정갈하게 놓인 흰 저고리와 쪽빛 고름, 실패와 가위, 바늘" style="object-position:50% 78%" fetchpriority="high">
     <div class="hero-inner">
       <div class="wrap">
         <p class="hero-kicker">COVER STORY · VOL.03</p>
@@ -1717,7 +1717,7 @@ table.cmp td.c-hanbok{background:rgba(143,47,34,.045)}
   </div>
 
   <h2>1. 실루엣 — 종 모양과 일자형</h2>
-  <p>가장 눈에 띄는 차이는 옆에서 본 모양이다. 한복은 속옷과 바지를 여러 겹 입은 위에 주름을 가득 잡은 치마를 입는다. 김지수·나영주(2022)는 한복이 겹속옷·바지·주름치마의 층층이 쌓여 풍성한 실루엣을 만들고, 한푸는 옷 한두 벌을 둘러입어 일자 실루엣이 된다고 정리한다. 같은 논문은 주름치마에 6~12폭의 천이 쓰였다고 적는다. 반면 한나라 한푸의 치마에는 주름이 없었다. 2025년 『감성과학』 논문에서 두 연구자는 흰 가죽띠, 주름치마, 관모의 전통에서도 두 복식이 서로 다른 길을 걸었다고 밝혔다.</p>
+  <p>가장 눈에 띄는 차이는 옆에서 본 모양이다. 한복은 속옷과 바지를 여러 겹 입은 위에 주름을 가득 잡은 치마를 입는다. 김지수·나영주(2022)는 한복이 겹속옷·바지·주름치마가 층층이 쌓여 풍성한 실루엣을 만들고, 한푸는 옷 한두 벌을 둘러입어 일자 실루엣이 된다고 정리한다. 같은 논문은 주름치마에 6~12폭의 천이 쓰였다고 적는다. 반면 한나라 한푸의 치마에는 주름이 없었다. 2025년 『감성과학』 논문에서 두 연구자는 흰 가죽띠, 주름치마, 관모의 전통에서도 두 복식이 서로 다른 길을 걸었다고 밝혔다.</p>
 
   <h2>2. 착용법 — 투피스와 원피스</h2>
   <p>두 번째 차이는 입는 순서다. 한복은 ‘하의 먼저, 상의 나중’이다. 치마나 바지를 입고 그 위에 짧은 저고리를 얹어 고름으로 묶는다. 반면 한푸의 전형은 긴 겉옷과 치마를 몸에 둘러매는 원피스형, 곧 상의하상(上衣下裳)이다. 김지수·나영주는 “한복은 남녀 모두 하의 위에 상의를 입는 형식이지만, 한푸는 길게 휘감는 원피스 형태”라고 설명한다. 통일신라 때 중국식 ‘치마를 상의 위로 입는’ 방식이 잠시 들어왔다가 조선에서 다시 ‘치마 위에 저고리’로 돌아간 일은, 이 순서가 얼마나 오래 붙든 뼈대인지 보여 준다.</p>
@@ -2261,8 +2261,7 @@ function renderArticle(id){
   btn.setAttribute('aria-pressed', String(on));
   document.getElementById('save-label').textContent = on ? '저장됨' : '저장';
   document.getElementById('reader').classList.add('on');
-  document.getElementById('home-v1').classList.remove('on');
-  document.getElementById('home-v2').classList.remove('on');
+  document.querySelectorAll('main.view').forEach(m => m.classList.remove('on'));
   document.title = a.title + ' — ASTRA ' + cfg.label;
   syncIssueUI();
   window.scrollTo(0,0);
