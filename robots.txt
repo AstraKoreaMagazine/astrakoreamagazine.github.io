@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# 검색 로봇 안내 — ASTRA 매거진 (Vol.01)
-Sitemap: https://astralee81.github.io/sitemap.xml
+# 검색 로봇 안내 — ASTRA 매거진 (VOL.01 · VOL.02)
+Sitemap: https://astrakoreamagazine.github.io/sitemap.xml

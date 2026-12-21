@@ -2,13 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://astralee81.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://astrakoreamagazine.github.io/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://astralee81.github.io/og_image.jpg</image:loc>
+      <image:loc>https://astrakoreamagazine.github.io/og_image.jpg</image:loc>
       <image:title>ASTRA Vol.01 커버 — 여백의 옷, 한복</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/cover_andre_kim.jpg</image:loc>
+      <image:title>ASTRA Vol.02 커버 — 하얀 무대, 한국의 꿈 (故 앙드레 김 오마주 화보)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/hero_hanbok.jpg</image:loc>
+      <image:title>ASTRA Vol.01 대표 화보 — 흰 모시 저고리</image:title>
     </image:image>
   </url>
 </urlset>
