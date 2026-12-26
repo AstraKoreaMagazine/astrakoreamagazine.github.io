@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://astrakoreamagazine.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://astrakoreamagazine.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrakoreamagazine.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astrakoreamagazine.github.io/en/"/>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -33,6 +37,46 @@
     <image:image>
       <image:loc>https://astrakoreamagazine.github.io/hero_hanbok.jpg</image:loc>
       <image:title>ASTRA Vol.01 대표 화보 — 흰 모시 저고리</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://astrakoreamagazine.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://astrakoreamagazine.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrakoreamagazine.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astrakoreamagazine.github.io/en/"/>
+    <lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://astrakoreamagazine.github.io/en/hanbok-vs-hanfu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrakoreamagazine.github.io/en/hanbok-vs-hanfu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://astrakoreamagazine.github.io/#/a/hanbok-hanfu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astrakoreamagazine.github.io/en/hanbok-vs-hanfu/"/>
+    <lastmod>2026-12-27</lastmod><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/v3_cover_hanbok.jpg</image:loc>
+      <image:title>Hanbok vs. Hanfu — ASTRA English Edition</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://astrakoreamagazine.github.io/en/ansi-fortress/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrakoreamagazine.github.io/en/ansi-fortress/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://astrakoreamagazine.github.io/#/a/ansi-645"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astrakoreamagazine.github.io/en/ansi-fortress/"/>
+    <lastmod>2026-12-27</lastmod><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/v3_ansi_fortress.jpg</image:loc>
+      <image:title>645 Siege of Ansi Fortress — ASTRA English Edition</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://astrakoreamagazine.github.io/en/andre-kim/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://astrakoreamagazine.github.io/en/andre-kim/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://astrakoreamagazine.github.io/#/a/andre-kim"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://astrakoreamagazine.github.io/en/andre-kim/"/>
+    <lastmod>2026-12-27</lastmod><priority>0.8</priority>
+    <image:image>
+      <image:loc>https://astrakoreamagazine.github.io/images/cover_andre_kim.jpg</image:loc>
+      <image:title>André Kim homage — ASTRA English Edition</image:title>
     </image:image>
   </url>
 </urlset>
